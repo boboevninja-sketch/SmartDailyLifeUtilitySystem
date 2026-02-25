@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "SmartDailyLifeUtilitySystem": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
