@@ -3,11 +3,11 @@ using System;
 namespace SmartDailyLifeUtilitySystem
 {
     class Program
-    {
+{
         static void Main()
-        {
+{
             while (true)
-            {
+{
 Console.Clear();
 Console.WriteLine("===== Smart Daily Life Utility System =====");
 Console.WriteLine("1. Health Checker");
@@ -16,7 +16,7 @@ Console.WriteLine("3. Text Analyzer");
 Console.WriteLine("4. Exit");
 int choice = ReadInt("Tanlang: ");
 switch (choice)
-                {
+{
                     case 1: HealthChecker(); break;
                     case 2: ShoppingCalculator(); break;
                     case 3: TextAnalyzer(); break;
